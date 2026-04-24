@@ -1,0 +1,6 @@
+*.pt
+*.npz
+data/processed/
+__pycache__/
+*.pyc
+*.log

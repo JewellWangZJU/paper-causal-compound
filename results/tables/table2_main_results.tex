@@ -1,0 +1,18 @@
+\begin{table}[ht]
+\centering
+\caption{Causal Estimates of Drought Effect on VTC}
+\label{tab:main_results}
+\begin{tabular}{lcccc}
+\hline
+  Method & Estimate & SE & p-value & N \\
+\hline
+  OLS (naive) & -1.580* & (0.781) & 0.0430 & 4,703 \\
+  OLS (state+year FE) & 1.684 & (1.006) & 0.0940 & 4,703 \\
+  PSM (ATT, pp) & 2.455** & (0.758) & 0.0012 & 4,703 \\
+  Doubly Robust (pp) & 2.168** & (0.788) & 0.0059 & 4,703 \\
+  IV Spec A (no yr FE) & -143.885* & (59.052) & 0.0148 & 4,703 \\
+  IV Spec B (yr FE) & -47.244 & (24.768) & 0.0565 & 4,703 \\
+\hline
+\end{tabular}
+\\\footnotesize{$^{***}p<0.001$, $^{**}p<0.01$, $^{*}p<0.05$. Robust standard errors in parentheses.}
+\end{table}

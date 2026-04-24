@@ -1,0 +1,71 @@
+\begin{thebibliography}{9}
+\providecommand{\natexlab}[1]{#1}
+\providecommand{\url}[1]{\texttt{#1}}
+\expandafter\ifx\csname urlstyle\endcsname\relax
+  \providecommand{\doi}[1]{doi: #1}\else
+  \providecommand{\doi}{doi: \begingroup \urlstyle{rm}\Url}\fi
+
+\bibitem[Abatzoglou and Williams(2016)]{abatzoglou2016}
+John~T Abatzoglou and A~Park Williams.
+\newblock Impact of anthropogenic climate change on wildfire across western
+  {US} forests.
+\newblock \emph{Proceedings of the National Academy of Sciences}, 113\penalty0
+  (42):\penalty0 11770--11775, 2016.
+
+\bibitem[Angrist and Pischke(2009)]{angrist2009}
+Joshua~D Angrist and J{\"o}rn-Steffen Pischke.
+\newblock \emph{Mostly Harmless Econometrics: An Empiricist's Companion}.
+\newblock Princeton University Press, 2009.
+
+\bibitem[Cayan et~al.(1999)Cayan, Redmond, and Riddle]{cayan1999}
+Daniel~R Cayan, Kelly~T Redmond, and Laurence~G Riddle.
+\newblock {ENSO} and hydrologic extremes in the western {United States}.
+\newblock \emph{Journal of Climate}, 12\penalty0 (9):\penalty0 2881--2893,
+  1999.
+
+\bibitem[Coop et~al.(2020)Coop, Parks, Stevens-Rumann, Crausbay, Higuera,
+  Hurteau, Tepley, Whitman, Assal, Collins, et~al.]{coop2020}
+Jonathan~D Coop, Sean~A Parks, Camille~S Stevens-Rumann, Shelley~D Crausbay,
+  Philip~E Higuera, Matthew~D Hurteau, Alan Tepley, Ellen Whitman, Timothy
+  Assal, Brandon~M Collins, et~al.
+\newblock Wildfire-driven forest conversion in western {North American}
+  landscapes.
+\newblock \emph{BioScience}, 70\penalty0 (8):\penalty0 659--673, 2020.
+
+\bibitem[Davis et~al.(2023)Davis, Robles, Kemp, Darling, Joe, Buma, and
+  Fornwalt]{davis2023}
+Kimberley~T Davis, Marcos~D Robles, Kerry~B Kemp, Lila~N Darling, Aarin Joe,
+  Brian Buma, and Paula~J Fornwalt.
+\newblock Wildfires and climate change push low-elevation forests across a
+  critical climate threshold for tree regeneration.
+\newblock \emph{Proceedings of the National Academy of Sciences}, 120\penalty0
+  (8):\penalty0 e2208120120, 2023.
+
+\bibitem[Oster(2019)]{oster2019}
+Emily Oster.
+\newblock Unobservable selection and coefficient stability: {Theory} and
+  evidence.
+\newblock \emph{Journal of Business \& Economic Statistics}, 37\penalty0
+  (2):\penalty0 187--204, 2019.
+
+\bibitem[Robins et~al.(1994)Robins, Rotnitzky, and Zhao]{robins1994}
+James~M Robins, Andrea Rotnitzky, and Lue~Ping Zhao.
+\newblock Estimation of regression coefficients when some regressors are not
+  always observed.
+\newblock \emph{Journal of the American Statistical Association}, 89\penalty0
+  (427):\penalty0 846--866, 1994.
+
+\bibitem[Staiger and Stock(1997)]{staiger1997}
+Douglas Staiger and James~H Stock.
+\newblock Instrumental variables regression with weak instruments.
+\newblock \emph{Econometrica}, 65\penalty0 (3):\penalty0 557--586, 1997.
+
+\bibitem[Stevens-Rumann et~al.(2018)Stevens-Rumann, Kemp, Higuera, Harvey,
+  Rother, Donato, Morgan, and Veblen]{stevens-rumann2018}
+Camille~S Stevens-Rumann, Kerry~B Kemp, Philip~E Higuera, Brian~J Harvey,
+  Monica~T Rother, Daniel~C Donato, Penelope Morgan, and Thomas~T Veblen.
+\newblock Evidence for declining forest resilience to wildfires under climate
+  change.
+\newblock \emph{Ecology Letters}, 21\penalty0 (2):\penalty0 243--252, 2018.
+
+\end{thebibliography}
